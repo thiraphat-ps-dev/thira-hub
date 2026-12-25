@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="16" y="18" width="288" height="26" rx="6" fill="#fff" stroke="#e3e3e0" stroke-width="1"/>
+          <text x="34" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#2f9e57">+</text>
+          <text x="50" y="35" font-size="10" font-weight="700" fill="#191919">zod</text>
+          <text x="112" y="35" fill="#666">3.23.8</text>
+          <rect x="238" y="24" width="58" height="14" rx="7" fill="#2f9e57" opacity=".18"/><text x="267" y="34" text-anchor="middle" font-size="7.5" font-weight="700" fill="#2f9e57">ADDED</text>
+          <rect x="16" y="50" width="288" height="26" rx="6" fill="#fff" stroke="#e3e3e0" stroke-width="1"/>
+          <text x="34" y="67" text-anchor="middle" font-size="11" font-weight="700" fill="#d64541">−</text>
+          <text x="50" y="67" font-size="10" font-weight="700" fill="#191919">moment</text>
+          <text x="112" y="67" fill="#666">2.30.1</text>
+          <rect x="238" y="56" width="58" height="14" rx="7" fill="#d64541" opacity=".18"/><text x="267" y="66" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d64541">REMOVED</text>
+          <rect x="16" y="82" width="288" height="26" rx="6" fill="#fff" stroke="#d99a00" stroke-width="1.5"/>
+          <text x="34" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#d99a00">↑</text>
+          <text x="50" y="99" font-size="10" font-weight="700" fill="#191919">react</text>
+          <text x="112" y="99" fill="#666">18.3.1 → 19.0.0</text>
+          <rect x="238" y="88" width="58" height="14" rx="7" fill="#d99a00" opacity=".18"/><text x="267" y="98" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d99a00">MAJOR</text>
+          <rect x="16" y="114" width="288" height="26" rx="6" fill="#fff" stroke="#e3e3e0" stroke-width="1"/>
+          <text x="34" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#7c4dff">×2</text>
+          <text x="50" y="131" font-size="10" font-weight="700" fill="#191919">lodash</text>
+          <text x="112" y="131" fill="#666">3.10.1, 4.17.21</text>
+          <rect x="238" y="120" width="58" height="14" rx="7" fill="#7c4dff" opacity=".18"/><text x="267" y="130" text-anchor="middle" font-size="7.5" font-weight="700" fill="#7c4dff">DUPLICATE</text>
+        </g>
+      </svg>

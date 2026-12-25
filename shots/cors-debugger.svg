@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="system-ui,sans-serif" font-size="10" font-weight="600">
+          <rect x="16" y="56" width="78" height="40" rx="8" fill="#fff" stroke="#e3e3e0"/><text x="28" y="80" fill="#191919">app.example</text>
+          <rect x="226" y="56" width="78" height="40" rx="8" fill="#fff" stroke="#e3e3e0"/><text x="236" y="80" fill="#191919">api.example</text>
+        </g>
+        <path d="M98 66h120" stroke="#c9c9c4" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <text x="132" y="60" font-family="ui-monospace,monospace" font-size="9" fill="#666">OPTIONS</text>
+        <path d="M222 86H104" stroke="#d64541" stroke-width="1.8"/><path d="M110 80l-7 6 7 6" fill="none" stroke="#d64541" stroke-width="1.8"/>
+        <circle cx="160" cy="86" r="9" fill="#fff" stroke="#d64541" stroke-width="1.8"/><path d="M156 82l8 8m0-8l-8 8" stroke="#d64541" stroke-width="1.8"/>
+        <rect x="16" y="112" width="288" height="34" rx="6" fill="#fff" stroke="#e3e3e0"/>
+        <rect x="16" y="112" width="4" height="34" fill="#d64541"/>
+        <text x="28" y="126" font-family="ui-monospace,monospace" font-size="8.5" fill="#191919">Method PATCH is not allowed by</text>
+        <text x="28" y="138" font-family="ui-monospace,monospace" font-size="8.5" fill="#191919">Access-Control-Allow-Methods</text>
+        <rect x="16" y="18" width="98" height="22" rx="11" fill="#2f9e57" opacity=".18"/><text x="26" y="33" font-family="ui-monospace,monospace" font-size="9" fill="#2f9e57">+ Allow-Methods</text>
+      </svg>

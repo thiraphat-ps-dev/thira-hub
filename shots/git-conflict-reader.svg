@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="14" y="22" width="94" height="96" rx="7" fill="#fff" stroke="#257de0"/>
+          <rect x="14" y="22" width="94" height="16" rx="7" fill="#257de0" opacity=".14"/><text x="22" y="33" fill="#257de0" font-family="system-ui,sans-serif" font-weight="700">YOUR BRANCH</text>
+          <text x="22" y="54" fill="#666" text-decoration="line-through">port: 3000</text><text x="22" y="68" fill="#2f9e57">port: 8080</text>
+          <rect x="113" y="22" width="94" height="96" rx="7" fill="#fff" stroke="#e3e3e0"/>
+          <rect x="113" y="22" width="94" height="16" rx="7" fill="#dcdcd7"/><text x="121" y="33" fill="#666" font-family="system-ui,sans-serif" font-weight="700">BASE</text>
+          <text x="121" y="54" fill="#191919">port: 3000</text>
+          <rect x="212" y="22" width="94" height="96" rx="7" fill="#fff" stroke="#7c4dff"/>
+          <rect x="212" y="22" width="94" height="16" rx="7" fill="#7c4dff" opacity=".14"/><text x="220" y="33" fill="#7c4dff" font-family="system-ui,sans-serif" font-weight="700">COMING IN</text>
+          <text x="220" y="54" fill="#666" text-decoration="line-through">port: 3000</text><text x="220" y="68" fill="#2f9e57">port: 4000</text>
+        </g>
+        <g font-family="system-ui,sans-serif" font-size="9.5">
+          <rect x="14" y="128" width="56" height="18" rx="9" fill="#191919"/><text x="22" y="140" fill="#f6f6f4">Keep top</text>
+          <rect x="76" y="128" width="64" height="18" rx="9" fill="#fff" stroke="#e3e3e0"/><text x="84" y="140" fill="#191919">Keep both</text>
+          <rect x="146" y="128" width="72" height="18" rx="9" fill="#fff" stroke="#2f9e57"/><text x="154" y="140" fill="#2f9e57">Combine ✓</text>
+        </g>
+      </svg>

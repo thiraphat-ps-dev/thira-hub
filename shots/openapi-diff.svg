@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <text x="16" y="31" font-size="11" font-weight="700" fill="#191919">1.4.0</text>
+          <path d="M58 27h18m-6-5 6 5-6 5" fill="none" stroke="#666" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="84" y="31" font-size="11" font-weight="700" fill="#d64541">2.0.0</text>
+          <rect x="228" y="18" width="76" height="18" rx="9" fill="#d64541"/><text x="266" y="30" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">MAJOR BUMP</text>
+          <rect x="16" y="44" width="288" height="30" rx="6" fill="#fff" stroke="#d64541"/>
+          <rect x="24" y="52" width="34" height="14" rx="4" fill="#257de0" opacity=".18"/><text x="41" y="62" text-anchor="middle" font-size="8" font-weight="700" fill="#257de0">GET</text>
+          <text x="66" y="57" fill="#191919">/orders/{id}</text><text x="66" y="68" font-size="7.5" fill="#666">response field "total" removed</text>
+          <rect x="238" y="52" width="58" height="14" rx="7" fill="#d64541" opacity=".18"/><text x="267" y="62" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d64541">BREAKING</text>
+          <rect x="16" y="78" width="288" height="30" rx="6" fill="#fff" stroke="#e3e3e0"/>
+          <rect x="24" y="86" width="34" height="14" rx="4" fill="#2f9e57" opacity=".18"/><text x="41" y="96" text-anchor="middle" font-size="8" font-weight="700" fill="#2f9e57">POST</text>
+          <text x="66" y="91" fill="#191919">/orders</text><text x="66" y="102" font-size="7.5" fill="#666">optional field "note" added</text>
+          <rect x="238" y="86" width="58" height="14" rx="7" fill="#2f9e57" opacity=".18"/><text x="267" y="96" text-anchor="middle" font-size="7.5" font-weight="700" fill="#2f9e57">SAFE</text>
+          <rect x="16" y="112" width="288" height="30" rx="6" fill="#fff" stroke="#d64541"/>
+          <rect x="24" y="120" width="34" height="14" rx="4" fill="#d64541" opacity=".18"/><text x="41" y="130" text-anchor="middle" font-size="8" font-weight="700" fill="#d64541">DEL</text>
+          <text x="66" y="125" fill="#191919">/carts/{id}</text><text x="66" y="136" font-size="7.5" fill="#666">endpoint removed</text>
+          <rect x="238" y="120" width="58" height="14" rx="7" fill="#d64541" opacity=".18"/><text x="267" y="130" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d64541">BREAKING</text>
+        </g>
+      </svg>

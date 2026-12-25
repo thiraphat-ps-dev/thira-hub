@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <rect x="20" y="16" width="132" height="128" rx="8" fill="#fff" stroke="#e3e3e0"/>
+        <rect x="30" y="26" width="112" height="10" rx="5" fill="#c9c9c4"/>
+        <rect x="30" y="44" width="112" height="34" rx="4" fill="none" stroke="#d64541" stroke-dasharray="4 3" stroke-width="1.5"/>
+        <rect x="30" y="86" width="112" height="34" rx="4" fill="#d64541" opacity=".22"/>
+        <path d="M86 80v6m-4-4 4 4 4-4" fill="none" stroke="#d64541" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="30" y="126" width="70" height="8" rx="4" fill="#dcdcd7"/>
+        <g font-family="system-ui,sans-serif">
+          <text x="170" y="44" font-size="11" fill="#666">CLS</text>
+          <text x="170" y="74" font-size="28" font-weight="700" fill="#d99a00">0.18</text>
+          <rect x="170" y="86" width="130" height="8" rx="4" fill="#dcdcd7"/><rect x="170" y="86" width="52" height="8" rx="4" fill="#2f9e57"/><rect x="222" y="86" width="40" height="8" fill="#d99a00"/>
+          <text x="170" y="116" font-size="9.5" fill="#191919" font-weight="600">img.hero</text>
+          <text x="170" y="130" font-size="9" fill="#666">no width and height</text>
+        </g>
+      </svg>

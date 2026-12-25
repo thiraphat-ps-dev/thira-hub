@@ -1,0 +1,74 @@
+[
+ {
+  "id": "58217a113d45",
+  "date": "2026-12-11",
+  "t": "How to Read Long TypeScript Errors: Start at the Bottom, Then Follow the Path",
+  "tt": "อ่าน TypeScript Error ยาว ๆ ให้เร็ว: เริ่มจากบรรทัดล่างสุด แล้วไล่ตาม path",
+  "u": "https://thiraphat-ps-dev.medium.com/how-to-read-long-typescript-errors-start-at-the-bottom-then-follow-the-path-58217a113d45",
+  "ut": "https://thiraphat-ps-dev.medium.com/%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%99-typescript-error-%E0%B8%A2%E0%B8%B2%E0%B8%A7-%E0%B9%86-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%A7-%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%97%E0%B8%B1%E0%B8%94%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94-%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B9%84%E0%B8%A5%E0%B9%88%E0%B8%95%E0%B8%B2%E0%B8%A1-path-fe41e6e8be6b"
+ },
+ {
+  "id": "96f4037965c6",
+  "date": "2026-12-09",
+  "t": "Writing a GIF Encoder in Vanilla JavaScript: Median Cut, LZW and Frame Differences",
+  "tt": "เขียน GIF Encoder เองด้วย Vanilla JavaScript: Median Cut, LZW และการเก็บเฉพาะส่วนที่เปลี่ยน",
+  "u": "https://thiraphat-ps-dev.medium.com/writing-a-gif-encoder-in-vanilla-javascript-median-cut-lzw-and-frame-differences-96f4037965c6",
+  "ut": "https://thiraphat-ps-dev.medium.com/%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99-gif-encoder-%E0%B9%80%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-vanilla-javascript-median-cut-lzw-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%80%E0%B8%89%E0%B8%9E%E0%B8%B2%E0%B8%B0%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99-70c1b2aa51fa"
+ },
+ {
+  "id": "6e6ba3bf2670",
+  "date": "2026-12-09",
+  "t": "Replacing GitHub Stats Cards with One Pixel-Art SVG: Text Without Fonts, Data as Scenery",
+  "tt": "เปลี่ยนการ์ด GitHub Stats เป็น Pixel Art SVG ภาพเดียว: วาดตัวอักษรเองโดยไม่ใช้ฟอนต์",
+  "u": "https://thiraphat-ps-dev.medium.com/replacing-github-stats-cards-with-one-pixel-art-svg-text-without-fonts-data-as-scenery-6e6ba3bf2670",
+  "ut": "https://thiraphat-ps-dev.medium.com/%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%94-github-stats-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99-pixel-art-svg-%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7-%E0%B8%A7%E0%B8%B2%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%A3%E0%B9%80%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%9F%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B9%8C-c75272c3635e"
+ },
+ {
+  "id": "d461b429b7fd",
+  "date": "2026-11-26",
+  "t": "Building an Animated Pixel-Art SVG for Your GitHub Profile with CSS Only",
+  "tt": "ทำภาพ Pixel Art เคลื่อนไหวบน GitHub Profile ด้วย SVG และ CSS ล้วน",
+  "u": "https://thiraphat-ps-dev.medium.com/building-an-animated-pixel-art-svg-for-your-github-profile-with-css-only-d461b429b7fd",
+  "ut": "https://thiraphat-ps-dev.medium.com/%E0%B8%97%E0%B8%B3%E0%B8%A0%E0%B8%B2%E0%B8%9E-pixel-art-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%AB%E0%B8%A7%E0%B8%9A%E0%B8%99-github-profile-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-svg-%E0%B9%81%E0%B8%A5%E0%B8%B0-css-%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%99-3d8cb28f7f10"
+ },
+ {
+  "id": "123502e0c1ee",
+  "date": "2026-11-19",
+  "t": "Painting Pixel-Art Scenes in Code: Dithering, Light Maps and Life in Lofi Room",
+  "tt": "วาดฉาก Pixel Art ด้วยโค้ดล้วน: Dither, Light Map และฉากที่มีชีวิตใน Lofi Room",
+  "u": "https://thiraphat-ps-dev.medium.com/painting-pixel-art-scenes-in-code-dithering-light-maps-and-life-in-lofi-room-123502e0c1ee",
+  "ut": "https://thiraphat-ps-dev.medium.com/%E0%B8%A7%E0%B8%B2%E0%B8%94%E0%B8%89%E0%B8%B2%E0%B8%81-pixel-art-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%99-dither-light-map-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%99-lofi-room-725c02b95d01"
+ },
+ {
+  "id": "a3bc4b0c0b66",
+  "date": "2026-11-18",
+  "t": "4 Days, 140 Commits with Claude Code: What It Did and Where It Still Needed Me",
+  "tt": "4 วัน 140 commits กับ Claude Code: ทำอะไรได้บ้าง และตรงไหนที่ยังต้องใช้คน",
+  "u": "https://medium.com/p/a3bc4b0c0b66",
+  "ut": "https://medium.com/p/ca4a37f38ef7"
+ },
+ {
+  "id": "89b53b67afb7",
+  "date": "2026-11-16",
+  "t": "Rounding Every Corner of a Variable Font with a Script: Lessons from Thira Sans",
+  "tt": "ปัดมุมทุกมุมของ Variable Font ด้วย Script: บทเรียนจาก Thira Sans",
+  "u": "https://medium.com/p/89b53b67afb7",
+  "ut": "https://medium.com/p/1b62c21be766"
+ },
+ {
+  "id": "dbf90becc1bd",
+  "date": "2026-11-15",
+  "t": "Dogfooding a React UI Library: Building a Scroll-Driven Portfolio with Pure CSS",
+  "tt": "Dogfooding UI Library ของตัวเอง: สร้าง Portfolio แบบ Scroll-Driven ด้วย CSS ล้วน",
+  "u": "https://medium.com/p/dbf90becc1bd",
+  "ut": "https://medium.com/p/ea4725a72618"
+ },
+ {
+  "id": "69975f7c3607",
+  "date": "2026-11-15",
+  "t": "Building a React UI Library with Native CSS: Lessons from thira-ui",
+  "tt": "จาก Modern CSS สู่ UI Library จริง: บทเรียนจากการสร้าง thira-ui",
+  "u": "https://medium.com/p/69975f7c3607",
+  "ut": "https://medium.com/p/2df3821712ae"
+ }
+]

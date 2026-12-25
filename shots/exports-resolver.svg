@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="8.5">
+          <rect x="14" y="18" width="292" height="20" rx="4" fill="#f1f1ee"/>
+          <text x="20" y="31" fill="#666">import</text><text x="92" y="31" fill="#666">Node import</text><text x="160" y="31" fill="#666">require()</text><text x="228" y="31" fill="#666">TS require</text>
+          <rect x="14" y="40" width="292" height="30" fill="#fff" stroke="#e3e3e0"/>
+          <text x="20" y="58" fill="#191919" font-weight="700">my-lib</text>
+          <text x="92" y="54" fill="#191919">index.js</text><rect x="92" y="58" width="22" height="9" rx="2" fill="#2f9e57" opacity=".2"/><text x="94" y="65" fill="#2f9e57" font-size="7">ESM</text>
+          <text x="160" y="54" fill="#191919">index.cjs</text><rect x="160" y="58" width="22" height="9" rx="2" fill="#d99a00" opacity=".25"/><text x="162" y="65" fill="#d99a00" font-size="7">CJS</text>
+          <rect x="222" y="41" width="83" height="28" fill="#d64541" opacity=".1"/>
+          <text x="228" y="54" fill="#d64541">index.d.ts</text><text x="228" y="65" fill="#d64541" font-size="7">types ESM ✕</text>
+          <rect x="14" y="70" width="292" height="30" fill="#fff" stroke="#e3e3e0"/>
+          <text x="20" y="88" fill="#191919" font-weight="700">my-lib/utils</text>
+          <text x="92" y="88" fill="#191919">utils.js</text><text x="160" y="88" fill="#191919">utils.js</text><text x="228" y="88" fill="#191919">utils.d.ts</text>
+          <rect x="14" y="100" width="292" height="30" fill="#fff" stroke="#e3e3e0"/>
+          <text x="20" y="118" fill="#191919" font-weight="700">my-lib/dist/x</text>
+          <text x="92" y="118" fill="#d64541">not exported</text><text x="160" y="118" fill="#d64541">not exported</text><text x="228" y="118" fill="#d64541">not exported</text>
+        </g>
+        <rect x="14" y="138" width="160" height="12" rx="6" fill="#dcdcd7"/>
+      </svg>

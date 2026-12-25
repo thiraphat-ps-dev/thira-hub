@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="16" y="16" width="158" height="128" rx="8" fill="#fff" stroke="#e3e3e0"/>
+          <text x="26" y="36" fill="#191919"><tspan fill="#7c4dff">query</tspan> Cart(<tspan fill="#d99a00">$id</tspan>: ID!) {</text>
+          <text x="37" y="51" fill="#191919">cart(id: <tspan fill="#d99a00">$id</tspan>) {</text>
+          <text x="48" y="66" fill="#0b8a8a">items <tspan fill="#191919">{</tspan> qty price <tspan fill="#191919">}</tspan></text>
+          <text x="48" y="81" fill="#0b8a8a">total</text>
+          <text x="37" y="96" fill="#191919">}</text>
+          <text x="26" y="111" fill="#191919">}</text>
+          <rect x="26" y="120" width="138" height="16" rx="8" fill="#f1f1ee"/>
+          <text x="34" y="131" font-size="8" fill="#666">auth: Bearer ••••••••••</text>
+          <rect x="184" y="16" width="120" height="128" rx="8" fill="#fff" stroke="#e3e3e0"/>
+          <text x="194" y="33" font-size="7.5" fill="#666">VARIABLES</text>
+          <text x="194" y="49" fill="#191919">{ <tspan fill="#257de0">"id"</tspan>: <tspan fill="#2f9e57">"c_42"</tspan> }</text>
+          <path d="M184 60h120" stroke="#e3e3e0"/>
+          <text x="194" y="76" font-size="7.5" fill="#666">RESPONSE DIFF</text>
+          <text x="204" y="93" fill="#191919"><tspan fill="#257de0">"qty"</tspan>: 2</text>
+          <rect x="185" y="100" width="118" height="16" fill="#d64541" opacity=".16"/>
+          <text x="192" y="111" fill="#d64541">- "total": 420</text>
+          <rect x="185" y="116" width="118" height="16" fill="#2f9e57" opacity=".16"/>
+          <text x="192" y="127" fill="#2f9e57">+ "total": 460</text>
+        </g>
+      </svg>

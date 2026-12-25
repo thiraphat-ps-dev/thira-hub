@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="system-ui,sans-serif" font-size="9.5">
+          <text x="16" y="34" fill="#191919" font-weight="600">Browser</text>
+          <rect x="76" y="24" width="120" height="14" rx="4" fill="#2f9e57"/><rect x="196" y="24" width="60" height="14" rx="4" fill="#d99a00" opacity=".7"/>
+          <text x="82" y="34" fill="#fff" font-size="8.5">fresh 1 h</text><text x="200" y="34" fill="#191919" font-size="8.5">stale, revalidate</text>
+          <text x="16" y="70" fill="#191919" font-weight="600">CDN</text>
+          <rect x="76" y="60" width="180" height="14" rx="4" fill="#2f9e57"/><rect x="256" y="60" width="48" height="14" rx="4" fill="#257de0" opacity=".5"/>
+          <text x="82" y="70" fill="#fff" font-size="8.5">fresh 1 day (s-maxage)</text>
+          <path d="M150 16v70" stroke="#d64541" stroke-width="1.6"/><text x="154" y="94" fill="#d64541" font-size="8.5">age 37 min</text>
+        </g>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="16" y="108" width="288" height="36" rx="6" fill="#fff" stroke="#e3e3e0"/>
+          <text x="24" y="123" fill="#666">Cache-Control:</text><text x="112" y="123" fill="#191919">max-age=3600,</text>
+          <text x="112" y="136" fill="#191919">s-maxage=86400</text>
+        </g>
+      </svg>

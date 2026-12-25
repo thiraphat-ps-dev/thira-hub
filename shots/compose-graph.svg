@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g fill="none" stroke-width="1.6">
+          <path d="M100 52C116 52 116 80 132 80" stroke="#2f9e57"/><path d="M100 108C116 108 116 80 132 80" stroke="#c9c9c4"/>
+          <path d="M214 80H236" stroke="#c9c9c4"/>
+        </g>
+        <g font-family="system-ui,sans-serif" font-size="10" font-weight="600">
+          <rect x="16" y="38" width="84" height="28" rx="7" fill="#fff" stroke="#e3e3e0"/><text x="26" y="56" fill="#191919">db</text>
+          <rect x="70" y="44" width="24" height="16" rx="8" fill="#2f9e57" opacity=".18"/><text x="78" y="56" fill="#2f9e57">♥</text>
+          <rect x="16" y="94" width="84" height="28" rx="7" fill="#fff" stroke="#e3e3e0"/><text x="26" y="112" fill="#191919">cache</text>
+          <rect x="132" y="66" width="82" height="28" rx="7" fill="#fff" stroke="#257de0" stroke-width="2"/><text x="142" y="84" fill="#191919">web</text>
+          <rect x="172" y="72" width="36" height="16" rx="8" fill="#257de0" opacity=".16"/><text x="177" y="84" fill="#257de0" font-size="9">:8080</text>
+          <rect x="236" y="66" width="70" height="28" rx="7" fill="#fff" stroke="#e3e3e0"/><text x="246" y="84" fill="#191919">worker</text>
+        </g>
+        <rect x="16" y="134" width="40" height="14" rx="7" fill="#d99a00" opacity=".2"/><text x="22" y="144" font-family="system-ui,sans-serif" font-size="8" font-weight="700" fill="#d99a00">CHECK</text>
+        <text x="62" y="144" font-family="ui-monospace,monospace" font-size="8.5" fill="#666">5432 open on every interface</text>
+      </svg>

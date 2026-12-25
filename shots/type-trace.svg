@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="16" y="16" width="288" height="32" rx="8" fill="#fff" stroke="#d64541" stroke-width="1.5"/>
+          <rect x="24" y="24" width="44" height="16" rx="8" fill="#d64541" opacity=".18"/><text x="46" y="35" text-anchor="middle" fill="#d64541" font-weight="700" font-size="8">TS2322</text>
+          <text x="76" y="35.5" fill="#191919">zip: string is not assignable to number</text>
+          <path d="M30 58v8h8M44 78v8h8M58 98v8h8M72 118v8h8" fill="none" stroke="#c9c9c4" stroke-width="1.4"/>
+          <text x="42" y="69" fill="#191919">Props</text>
+          <text x="56" y="89" fill="#191919">user</text>
+          <text x="70" y="109" fill="#191919">address</text>
+          <rect x="116" y="99" width="76" height="14" rx="7" fill="#dcdcd7"/><text x="154" y="109" text-anchor="middle" font-size="8" fill="#666">{ … 12 more }</text>
+          <rect x="80" y="118" width="224" height="18" rx="5" fill="#d64541" opacity=".12"/>
+          <text x="86" y="130" fill="#d64541" font-weight="700">zip</text>
+          <text x="112" y="130" fill="#d64541">string</text>
+          <path d="M152 127h14m-5-4 5 4-5 4" fill="none" stroke="#666" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="174" y="130" fill="#2f9e57">number</text>
+          <text x="296" y="130" text-anchor="end" font-size="8" fill="#666">root cause</text>
+        </g>
+      </svg>

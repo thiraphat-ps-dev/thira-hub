@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="10">
+          <rect x="16" y="22" width="122" height="116" rx="8" fill="#fff" stroke="#e3e3e0"/>
+          <text x="26" y="42" fill="#d64541">TypeError</text>
+          <text x="26" y="62" fill="#666">at a app.js:1:52</text>
+          <text x="26" y="80" fill="#666">at c app.js:1:98</text>
+          <text x="26" y="98" fill="#666">at s app.js:1:181</text>
+          <rect x="26" y="110" width="80" height="6" rx="3" fill="#c9c9c4"/><rect x="26" y="122" width="60" height="6" rx="3" fill="#c9c9c4"/>
+        </g>
+        <path d="M146 80h22m-7-7 7 7-7 7" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <g font-family="ui-monospace,monospace" font-size="10">
+          <rect x="176" y="22" width="128" height="116" rx="8" fill="#fff" stroke="#e3e3e0"/>
+          <text x="186" y="42" fill="#191919" font-weight="700">lineTotal</text>
+          <text x="186" y="56" fill="#257de0">src/cart.ts:6:35</text>
+          <rect x="176" y="66" width="128" height="16" fill="#d99a00" opacity=".18"/>
+          <text x="186" y="78" fill="#191919">qty * product.price</text>
+          <text x="186" y="104" fill="#191919" font-weight="700">cartTotal</text>
+          <text x="186" y="118" fill="#257de0">src/cart.ts:10:15</text>
+        </g>
+      </svg>

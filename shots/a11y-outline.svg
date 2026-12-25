@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="system-ui,sans-serif" font-size="10">
+          <rect x="16" y="16" width="140" height="128" rx="8" fill="#fff" stroke="#e3e3e0"/>
+          <text x="26" y="36" fill="#191919" font-weight="700">h1  Shop</text>
+          <text x="38" y="56" fill="#d64541" font-weight="700">h3  Lamps</text>
+          <text x="38" y="70" fill="#d64541" font-size="8.5">level 2 skipped</text>
+          <text x="38" y="92" fill="#191919" font-weight="700">h2  Delivery</text>
+          <text x="50" y="112" fill="#191919">h3  Returns</text>
+          <path d="M30 42v66M30 52h6M30 88h6M42 98v10h6" fill="none" stroke="#c9c9c4" stroke-width="1.3"/>
+          <rect x="170" y="16" width="134" height="26" rx="6" fill="#fff" stroke="#e3e3e0"/><text x="178" y="33" fill="#666">link</text><text x="206" y="33" fill="#191919" font-weight="600">"Home"</text>
+          <rect x="170" y="48" width="134" height="26" rx="6" fill="#fff" stroke="#d64541"/><text x="178" y="65" fill="#666">button</text><text x="216" y="65" fill="#d64541" font-weight="600">no name</text>
+          <rect x="170" y="80" width="134" height="26" rx="6" fill="#fff" stroke="#d99a00"/><text x="178" y="97" fill="#666">link</text><text x="206" y="97" fill="#d99a00" font-weight="600">"click here"</text>
+          <rect x="170" y="112" width="134" height="26" rx="6" fill="#fff" stroke="#e3e3e0"/><text x="178" y="129" fill="#666">textbox</text><text x="222" y="129" fill="#191919" font-weight="600">"Email"</text>
+        </g>
+      </svg>

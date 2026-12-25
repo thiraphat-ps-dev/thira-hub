@@ -1,0 +1,32 @@
+# Thira Hub
+
+One page to find every game, tool, song, picture and article made by Thira. Search works in Thai and English.
+
+- Today's picks change every day and are the same for everyone.
+- Songs play on the page, with the live [thira-music](https://github.com/thiraphat-ps-dev/thira-music) engine.
+- A search typed in the wrong keyboard layout (`gd,` for `เกม`) still finds things.
+- "Opened recently" is kept in the browser only.
+
+## Preview
+
+```
+node serve.mjs
+```
+
+Then open http://localhost:4180. Pictures and songs come from the live sites, so it needs the internet.
+
+## Update the list
+
+```
+node build.mjs
+```
+
+It reads the live repos, the public GitHub repo list and the Medium feed, then writes `hub.json`. It prints a `CHECK` list when something is missing, such as Thai words for a new game.
+
+| File | What it holds |
+|---|---|
+| `data/words.json` | Thai descriptions and search words |
+| `data/extra.json` | Things that are not in any of the other hubs |
+| `data/articles.json` | Every article; the Medium feed only keeps the last ten |
+
+The typeface is [Thira Sans](https://github.com/thiraphat-ps-dev/thira-sans), under the OFL in `fonts/OFL.txt`.

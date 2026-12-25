@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="16" y="16" width="288" height="20" rx="4" fill="#f1f1ee"/>
+          <text x="24" y="29" fill="#666">cookie</text><text x="150" y="29" fill="#666">stored</text><text x="226" y="29" fill="#666">sent</text>
+          <rect x="16" y="38" width="288" height="26" fill="#fff" stroke="#e3e3e0"/>
+          <text x="24" y="55" fill="#191919">session_id</text><rect x="148" y="44" width="48" height="14" rx="7" fill="#2f9e57" opacity=".18"/><text x="172" y="54" text-anchor="middle" font-size="7.5" font-weight="700" fill="#2f9e57">STORED</text><rect x="224" y="44" width="36" height="14" rx="7" fill="#2f9e57" opacity=".18"/><text x="242" y="54" text-anchor="middle" font-size="7.5" font-weight="700" fill="#2f9e57">SENT</text>
+          <rect x="16" y="64" width="288" height="26" fill="#fff" stroke="#e3e3e0"/>
+          <text x="24" y="81" fill="#191919">__Host-csrf</text><rect x="148" y="70" width="48" height="14" rx="7" fill="#2f9e57" opacity=".18"/><text x="172" y="80" text-anchor="middle" font-size="7.5" font-weight="700" fill="#2f9e57">STORED</text><rect x="224" y="70" width="58" height="14" rx="7" fill="#d99a00" opacity=".18"/><text x="253" y="80" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d99a00">NOT SENT</text>
+          <rect x="16" y="90" width="288" height="26" fill="#fff" stroke="#d64541"/>
+          <text x="24" y="107" fill="#191919">consent</text><rect x="148" y="96" width="58" height="14" rx="7" fill="#d64541" opacity=".18"/><text x="177" y="106" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d64541">REJECTED</text><text x="226" y="107" fill="#666">n/a</text>
+          <text x="16" y="138" fill="#666"><tspan fill="#7c4dff">SameSite=None</tspan> needs</text>
+          <rect x="128" y="127" width="62" height="16" rx="8" fill="#2f9e57" opacity=".18"/><text x="159" y="138" text-anchor="middle" fill="#2f9e57">+ Secure</text>
+        </g>
+      </svg>

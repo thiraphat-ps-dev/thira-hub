@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 320 160" aria-hidden="true"><rect width="100%" height="100%" fill="#f1f1ee"/>
+        <g font-family="ui-monospace,monospace" font-size="9">
+          <rect x="16" y="18" width="288" height="20" rx="4" fill="#f1f1ee"/>
+          <text x="24" y="31" fill="#666">key</text><text x="118" y="31" fill="#666">en</text><text x="214" y="31" fill="#666">th</text>
+          <rect x="16" y="40" width="288" height="26" fill="#fff" stroke="#e3e3e0"/>
+          <text x="24" y="57" fill="#191919">cart.checkout</text><text x="118" y="57" fill="#191919">Check out</text>
+          <rect x="210" y="46" width="48" height="14" rx="7" fill="#d64541" opacity=".18"/><text x="216" y="56" fill="#d64541" font-size="8" font-weight="700">MISSING</text>
+          <rect x="16" y="66" width="288" height="26" fill="#fff" stroke="#e3e3e0"/>
+          <text x="24" y="83" fill="#191919">app.greeting</text><text x="118" y="83" fill="#191919">Hello, {name}</text><text x="214" y="83" fill="#d99a00">{nmae}</text>
+          <rect x="16" y="92" width="288" height="26" fill="#fff" stroke="#e3e3e0"/>
+          <text x="24" y="109" fill="#191919">app.save</text><text x="118" y="109" fill="#191919">Save</text><text x="214" y="109" fill="#666">Save</text>
+          <text x="244" y="109" fill="#666" font-size="7.5">untranslated</text>
+        </g>
+        <rect x="16" y="128" width="60" height="8" rx="4" fill="#2f9e57"/><rect x="76" y="128" width="30" height="8" rx="4" fill="#dcdcd7"/>
+        <text x="114" y="136" font-family="system-ui,sans-serif" font-size="9" fill="#666">67% covered</text>
+      </svg>
