@@ -17,7 +17,7 @@ const clone = async (name, checkout) => {
   if (!existsSync(dir)) await run('git', ['clone', '-q', '--filter=blob:none', ...(checkout ? [] : ['--no-checkout']), GH + name + '.git', dir], opt);
   else { await run('git', ['-C', dir, 'fetch', '-q', 'origin'], opt); await run('git', ['-C', dir, checkout ? 'reset' : 'update-ref', ...(checkout ? ['-q', '--hard', 'origin/HEAD'] : ['HEAD', 'origin/HEAD'])], opt); }
 };
-const get = async (url, type) => { const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0' } }); if (!r.ok) throw new Error(url + ' ' + r.status); return r[type](); };
+const get = async (url, type) => { const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0', ...(url.startsWith('https://api.github.com') && process.env.GITHUB_TOKEN ? { authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {}) } }); if (!r.ok) throw new Error(url + ' ' + r.status); return r[type](); };
 const [, , , , repos, feed] = await Promise.all([
   clone('thira-games'), clone('thira-tools'), clone('thira-gallery'), clone('thira-music', true),
   get('https://api.github.com/users/thiraphat-ps-dev/repos?per_page=100', 'json'),
@@ -90,6 +90,11 @@ for (const a of known) items.push({ ...a, k: 'read' });
 items.push(...read('data/extra.json'));
 const seen = new Set();
 for (const i of items) { const key = i.k + i.id; if (seen.has(key)) warn.push('twice: ' + key); seen.add(key); if (!i.date) warn.push('no date: ' + key); }
-writeFileSync('hub.json', '[\n' + items.map(i => JSON.stringify(i)).join(',\n') + '\n]\n');
 const n = {}; for (const i of items) n[i.k] = (n[i.k] ?? 0) + 1;
+// A source page that changed its markup would empty a section without an error, so stop before saving a list that shrank a lot.
+if (existsSync('hub.json') && !process.argv.includes('--force')) {
+  const was = {}; for (const i of read('hub.json')) was[i.k] = (was[i.k] ?? 0) + 1;
+  for (const k in was) if ((n[k] ?? 0) < was[k] * .8) { console.error(`Stopped: "${k}" went from ${was[k]} to ${n[k] ?? 0}. Use --force if that is right.`); process.exit(1); }
+}
+writeFileSync('hub.json', '[\n' + items.map(i => JSON.stringify(i)).join(',\n') + '\n]\n');
 console.log(items.length, 'items', n); if (warn.length) console.log('CHECK\n' + warn.join('\n'));

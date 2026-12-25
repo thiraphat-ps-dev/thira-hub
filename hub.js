@@ -72,7 +72,7 @@ function home() {
     block('mix', fresh(), L.fresh, '', 'six'),
     block('play', [...big.slice(0, 8), ...Array.from({ length: 4 }, (_, n) => small[(dayNo * 7 + n * 17) % small.length])], L.hplay, allLink('play')),
     block('use', by.use, L.huse, '', 'three'),
-    block('listen', [...by.listen.filter(i => !i.sec), ...not(by.listen.filter(i => i.sec && !i.once)).slice(-8).reverse()], L.hlisten, allLink('listen')),
+    block('listen', [...by.listen.filter(i => !i.sec), ...not(by.listen.filter(i => i.sec && !i.once)).slice(0, 8)], L.hlisten, allLink('listen')),
     block('look', not(by.look).filter(i => i.kb < 200).slice(0, 6), L.hlook, allLink('look'), 'six'),
     block('read', by.read.slice(0, 6), L.hread, allLink('read')),
     block('dev', by.dev.slice(-6).concat(by.dev.slice(0, 6)), L.hdev, allLink('dev')),
@@ -208,5 +208,6 @@ words();
 try {
   items = await (await fetch('hub.json')).json();
   for (const k of KINDS) by[k] = items.filter(i => i.k === k);
+  by.listen.sort((a, b) => !!a.sec - !!b.sec || b.date.localeCompare(a.date)); // Lofi Room, then the newest songs
   items.forEach(index); fromUrl();
 } catch (e) { console.error(e); $('view').innerHTML = `<p class="none">${esc(L.nodata)}</p>`; }
