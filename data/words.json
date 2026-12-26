@@ -102,6 +102,7 @@
 "gitignore-checker":["ไฟล์นี้โดน ignore ไหม เพราะบรรทัดไหน","git gitignore ไม่ติดตามไฟล์"],
 "scripts-graph":["npm run แล้วรันอะไรบ้าง ตามลำดับ","npm scripts package.json yarn pnpm"],
 "jwt-inspector":["อ่าน JWT ดูวันหมดอายุ และตรวจลายเซ็น","token โทเคน ล็อกอิน auth"],
+"vuln-fix-planner":["วางแผนแก้ช่องโหว่ของแพ็กเกจจากผลสแกน","trivy aqua audit cve yarn npm resolutions overrides security ช่องโหว่ ความปลอดภัย แพ็กเกจ"],
 "docker-cache-reader":["build ขั้นไหนต้องรันใหม่","docker"],
 "eresolve-reader":["อ่าน npm ERESOLVE ให้รู้เรื่อง","npm error"],
 "lockfile-diff":["lockfile เปลี่ยนอะไรไปบ้าง","npm yarn"],
