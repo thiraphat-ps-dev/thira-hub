@@ -3,6 +3,8 @@
 One page to find every game, tool, song, picture and article made by Thira. Search works in Thai and English.
 
 - Today's picks change every day and are the same for everyone.
+- Each section can be filtered, and a filter has its own link, such as `#listen/thai` or `#play/puzzle`.
+- A button picks something at random from what the filter shows. For music it shuffles.
 - Songs play on the page, with the live [thira-music](https://github.com/thiraphat-ps-dev/thira-music) engine.
 - A search typed in the wrong keyboard layout (`gd,` for `เกม`) still finds things.
 - "Opened recently" is kept in the browser only.
@@ -27,6 +29,7 @@ A GitHub Action does this every day and publishes the result. It stops without p
 
 | File | What it holds |
 |---|---|
+| `GROUPS` in `hub.js` | The filters, and which tags, moods or series belong to each |
 | `data/words.json` | Thai descriptions and search words |
 | `data/extra.json` | Things that are not in any of the other hubs |
 | `data/articles.json` | Every article; the Medium feed only keeps the last ten |

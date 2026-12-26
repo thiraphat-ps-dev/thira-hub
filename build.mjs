@@ -40,7 +40,7 @@ for (const [, id, attrs, body] of show('thira-games', 'index.html').matchAll(/<a
   const pick = re => text(body.match(re)?.[1] ?? ''), w = words.games[id];
   if (!w) warn.push('no Thai words for game ' + id);
   items.push({ id, k: 'play', t: pick(/<b>(.*?)<\/b>/s), s: pick(/<small>(.*?)<\/small>/s), d: pick(/class="say"><span>(.*?)<\/span>/s) || pick(/class="say">(.*?)<\/span>/s) || pick(/<i>(.*?)<\/i>/s),
-    dt: w?.[0], w: w?.[1], u: `/thira-games/games/${id}/`, img: `/thira-games/covers/${id}.webp`, big: attrs.includes('data-kind') && body.includes('data-l=') ? 1 : undefined, date: gDates[`games/${id}/index.html`] });
+    dt: w?.[0], w: w?.[1], g: attrs.match(/data-tags="([^"]*)"/)?.[1], u: `/thira-games/games/${id}/`, img: `/thira-games/covers/${id}.webp`, big: attrs.includes('data-kind') && body.includes('data-l=') ? 1 : undefined, date: gDates[`games/${id}/index.html`] });
 }
 
 // ---------- tools, with the little drawing from each card saved as a picture ----------
@@ -50,14 +50,14 @@ const forAll = new Set(['pixel-portrait']);
 for (const part of show('thira-tools', 'index.html').split('<article class="tool"').slice(1)) {
   const [, href, name] = part.match(/<h2>.*?href="([^"]+)"[^>]*>(.*?)<\/a><\/h2>/s), id = href.split('/').filter(Boolean).pop(), w = words.tools[id];
   if (!w) warn.push('no Thai words for tool ' + id);
-  const every = /^[^>]*data-tags="everyone"/.test(part), body = part.slice(part.indexOf('class="body"'));
+  const tags = part.match(/^[^>]*data-tags="([^"]*)"/)?.[1], every = tags === 'everyone', body = part.slice(part.indexOf('class="body"'));
   let svg = part.match(/<svg class="shot".*?<\/svg>/s)?.[0];
   if (svg) {
     svg = svg.replace('class="shot"', 'xmlns="http://www.w3.org/2000/svg" width="640" height="320"').replace(/var\(--([a-z0-9]+)\)/g, (m, v) => ink[v] ?? (warn.push(`${id}: unknown colour ${v}`), 'gray')).replace(/&nbsp;/g, '\u00a0');
     writeFileSync(`shots/${id}.svg`, svg.replace(/>/, `><rect width="100%" height="100%" fill="${ink.well}"/>`));
   }
   items.push({ id, k: every || forAll.has(id) ? 'use' : 'dev', t: w?.[2] ?? text(name), tt: every ? text(name) : undefined, d: w?.[3] ?? text(body.match(/<p[^>]*>(.*?)<\/p>/s)[1]),
-    dt: w?.[0], w: [w?.[1], text(body.match(/class="tags">(.*?)<\/div>/s)?.[1] ?? '')].join(' '), u: href.replace('https://thiraphat-ps-dev.github.io', ''), img: svg ? `shots/${id}.svg` : undefined, date: born[id] });
+    dt: w?.[0], w: [w?.[1], text(body.match(/class="tags">(.*?)<\/div>/s)?.[1] ?? '')].join(' '), g: every ? undefined : tags, u: href.replace('https://thiraphat-ps-dev.github.io', ''), img: svg ? `shots/${id}.svg` : undefined, date: born[id] });
 }
 
 // ---------- music ----------
