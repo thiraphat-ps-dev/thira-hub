@@ -34,6 +34,6 @@ A GitHub Action does this every day and publishes the result. It stops without p
 | `data/extra.json` | Things that are not in any of the other hubs |
 | `data/articles.json` | Every article; the Medium feed only keeps the last ten |
 
-`og.jpg`, the picture shown when the link is shared, is a 1200x630 screenshot of `og/og.html`.
+`og.jpg`, the picture shown when the link is shared, is a 1200x630 screenshot of the front page.
 
 The letters at the top are drawn by `crew.js`; `cast.js` and `rubber.js` are plain copies from [thira-learning](https://github.com/thiraphat-ps-dev/thira-learning).
