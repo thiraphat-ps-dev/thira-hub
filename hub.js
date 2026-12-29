@@ -6,19 +6,19 @@ const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('thira-
 const T = {
   th: { front: 'หน้าแรก', play: 'เกม', use: 'เครื่องมือ', listen: 'เพลง', look: 'ภาพ', read: 'บทความ', dev: 'สำหรับนักพัฒนา', skip: 'ข้ามไปเนื้อหา', search: 'ค้นหา', clear: 'ล้างคำค้น', kinds: 'หมวด', today: 'หยิบมาให้วันนี้',
     phs: 'ย่อรูป แข่งรถ เพลงฝนตก', recent: 'เปิดล่าสุด', fresh: 'มาใหม่',
-    hplay: 'เล่นเกม', huse: 'เครื่องมือที่ใครก็ใช้ได้', hlisten: 'ฟังเพลง', hlook: 'ดูภาพ', hread: 'อ่านบทความ', hdev: 'สำหรับนักพัฒนา', all: n => `ดูทั้งหมด ${n}`, more: n => `ดูต่ออีก ${n}`,
+    hplay: 'เล่นเกม', hlearn: 'เรียนรู้แบบสนุก', huse: 'เครื่องมือที่ใครก็ใช้ได้', hlisten: 'ฟังเพลง', hlook: 'ดูภาพ', hread: 'อ่านบทความ', hdev: 'สำหรับนักพัฒนา', all: n => `ดูทั้งหมด ${n}`, more: n => `ดูต่ออีก ${n}`,
     found: (n, q) => `เจอ ${n} อย่างสำหรับ “${q}”`, none: q => `ไม่เจออะไรที่ตรงกับ “${q}”`, hint: 'ลองคำสั้นลง หรือ', back: 'กลับหน้าแรก', swapped: q => `แป้นพิมพ์น่าจะสลับภาษาอยู่ เลยค้นหา “${q}” ให้`,
     foot: 'ทั้งหมดนี้ทำโดย Thiraphat กับ Claude เปิดใช้ฟรี ไม่มีโฆษณา', about: 'เกี่ยวกับ Thiraphat', player: 'ตัวเล่นเพลง', next: 'เพลงถัดไป', volume: 'ความดัง', filter: 'กรองรายการ', every: 'ทั้งหมด', luck: { play: 'สุ่มเกมให้หน่อย', listen: 'สุ่มเพลง', look: 'สุ่มภาพให้ดู', dev: 'สุ่มเครื่องมือ' }, start: t => 'เล่นเพลง ' + t, stop: 'หยุดเพลง', wait: 'กำลังโหลดเพลง', fail: 'โหลดเพลงไม่ได้ ลองกดอีกครั้ง', nodata: 'โหลดรายการไม่ได้ ลองรีเฟรชหน้านี้' },
   en: { front: 'Home', play: 'Games', use: 'Tools', listen: 'Music', look: 'Pictures', read: 'Articles', dev: 'For developers', skip: 'Skip to content', search: 'Search', clear: 'Clear search', kinds: 'Sections', today: "Today's picks",
     phs: 'Try racing, PDF, rainy music', recent: 'Opened recently', fresh: 'New here',
-    hplay: 'Games', huse: 'Tools anyone can use', hlisten: 'Music', hlook: 'Pictures', hread: 'Articles', hdev: 'For developers', all: n => `See all ${n}`, more: n => `Show ${n} more`,
+    hplay: 'Games', hlearn: 'Learn something', huse: 'Tools anyone can use', hlisten: 'Music', hlook: 'Pictures', hread: 'Articles', hdev: 'For developers', all: n => `See all ${n}`, more: n => `Show ${n} more`,
     found: (n, q) => `${n} ${n === 1 ? 'match' : 'matches'} for “${q}”`, none: q => `Nothing matches “${q}”`, hint: 'Try a shorter word, or', back: 'go back to the start', swapped: q => `Your keyboard looked like it was in the other language, so this is a search for “${q}”`,
     foot: 'All of it is made by Thiraphat with Claude. Free, with no ads.', about: 'About Thiraphat', player: 'Music player', next: 'Next song', volume: 'Volume', filter: 'Filter the list', every: 'All', luck: { play: 'Pick a game for me', listen: 'Shuffle', look: 'Show me any picture', dev: 'Pick any tool' }, start: t => 'Play ' + t, stop: 'Stop the music', wait: 'Loading the song', fail: 'The song did not load. Press again to retry.', nodata: 'The list did not load. Try refreshing the page.' },
 };
 const KINDS = ['play', 'use', 'listen', 'look', 'read', 'dev'];
 // Filters inside a section: address, English, Thai, and the tags, moods or series that belong to it
 const GROUPS = {
-  play: [['big', 'Big 3D games', 'เกม 3D ตัวใหญ่', i => i.big], ['3d', 'All 3D', '3D ทั้งหมด', '3d'], ['arcade', 'Arcade', 'อาร์เคด', 'arcade action'], ['puzzle', 'Puzzle', 'พัซเซิล', 'puzzle']],
+  play: [['big', 'Big 3D games', 'เกม 3D ตัวใหญ่', i => i.big], ['3d', 'All 3D', '3D ทั้งหมด', '3d'], ['arcade', 'Arcade', 'อาร์เคด', 'arcade action'], ['puzzle', 'Puzzle', 'พัซเซิล', 'puzzle'], ['learn', 'Learn', 'เรียนรู้', 'learn']],
   listen: [['lofi', 'Lofi', 'โลไฟ', 'lofi,chillhop,jazz-hop,boom-bap,trip-hop'], ['calm', 'Calm and sleep', 'สงบ ก่อนนอน', 'calm,ambient,sleepy,lullaby,gentle,serene,hushed,dreamy,drowsy,tender,still,airy,piano,slow'],
     ['thai', 'Thai', 'ไทย', 'thai,thai classical,isan,mor lam,phin,lanna,luk thung,kantrum,ramwong,nora,songs for life,likay'],
     ['dance', 'Dance', 'เต้น', 'EDM,house,trance,dubstep,synthwave,eurobeat,dance,disco,future bass,progressive house,big room,electro house,melodic techno,hardcore,psytrance,drum & bass,breakbeat,synth-pop,party'],
@@ -87,6 +87,9 @@ function today() {
 const newest = k => by[k].reduce((a, b) => (b.date || '') > (a.date || '') ? b : a);
 const fresh = () => KINDS.map(newest).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 
+// sites that teach something would drown among the games
+const learn = () => items.filter(i => i.id === 'touch-type' || (i.g ?? '').split(' ').includes('learn')).reverse();
+
 function home() {
   const find = new Map(items.map(i => [key(i), i])), rec = store.get('recent', []).map(k => find.get(k)).filter(Boolean).slice(0, 6);
   const { game, tune, art } = picks(), up = new Set([...fresh(), game, tune, art]), not = l => l.filter(i => !up.has(i));
@@ -94,6 +97,7 @@ function home() {
   return '<div class="home">' + [
     rec.length ? block('mix', rec, L.recent, '', 'six') : '',
     block('mix', fresh(), L.fresh, '', 'six'),
+    block('mix', learn(), L.hlearn, '', 'three'),
     block('play', [...big.slice(0, 8), ...Array.from({ length: 4 }, (_, n) => small[(dayNo * 7 + n * 17) % small.length])], L.hplay, allLink('play')),
     block('use', by.use, L.huse, '', 'three'),
     block('listen', [...by.listen.filter(i => !i.sec), ...not(by.listen.filter(i => i.sec && !i.once)).slice(0, 8)], L.hlisten, allLink('listen')),
