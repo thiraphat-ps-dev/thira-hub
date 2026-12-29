@@ -97,7 +97,7 @@ function home() {
   return '<div class="home">' + [
     rec.length ? block('mix', rec, L.recent, '', 'six') : '',
     block('mix', fresh(), L.fresh, '', 'six'),
-    block('mix', learn(), L.hlearn, '', 'three'),
+    block('mix', learn(), L.hlearn),
     block('play', [...big.slice(0, 8), ...Array.from({ length: 4 }, (_, n) => small[(dayNo * 7 + n * 17) % small.length])], L.hplay, allLink('play')),
     block('use', by.use, L.huse, '', 'three'),
     block('listen', [...by.listen.filter(i => !i.sec), ...not(by.listen.filter(i => i.sec && !i.once)).slice(0, 8)], L.hlisten, allLink('listen')),
