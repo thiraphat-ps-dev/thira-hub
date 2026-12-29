@@ -36,4 +36,4 @@ A GitHub Action does this every day and publishes the result. It stops without p
 
 `og.jpg`, the picture shown when the link is shared, is a 1200x630 screenshot of `og/og.html`.
 
-The typeface is [Thira Sans](https://github.com/thiraphat-ps-dev/thira-sans), under the OFL in `fonts/OFL.txt`.
+The letters at the top are drawn by `crew.js`; `cast.js` and `rubber.js` are plain copies from [thira-learning](https://github.com/thiraphat-ps-dev/thira-learning).

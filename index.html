@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Thira Hub</title>
 <meta name="description" content="One place to find every game, tool, song, picture and article made by Thira. Search in Thai or English.">
-<meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1e1f23" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4c60b" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#f4c60b" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://thiraphat-ps-dev.github.io/thira-hub/">
 <meta property="og:title" content="Thira Hub">
 <meta property="og:description" content="Games, tools, songs, pictures and articles, all in one search. Free, with no ads.">
@@ -16,25 +16,28 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c92a62'/%3E%3Cpath d='M14 15h36v10H37v26H27V25H14z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/thira-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4c60b'/%3E%3Cpath d='M14 15h36v10H37v26H27V25H14z' fill='%2317130f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600;700&display=swap">
 <link rel="preload" href="hub.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="hub.css">
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">ข้ามไปเนื้อหา</a>
-<header class="side">
-  <h1><a href="./" id="home">Thira Hub</a></h1>
+<header class="top">
+<div class="bar">
+  <h1><a href="./" id="home"><span>Thira</span> Hub</a></h1>
+  <p class="tag" data-t="tag"></p>
   <form id="find" role="search" action="./">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
     <label class="sr" for="q" data-t="search">ค้นหา</label>
     <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
     <button id="clear" type="button" hidden data-l="clear"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </form>
-  <nav id="kinds" data-l="kinds"></nav>
   <button id="lang" type="button" lang="en">English</button>
+</div>
+<nav id="kinds" data-l="kinds"></nav>
 </header>
-<div class="page">
 <main id="main" tabindex="-1">
   <section id="today" data-l="today"></section>
   <p id="status" class="sr" role="status"></p>
@@ -49,7 +52,6 @@
     <li><a href="https://medium.com/@thiraphat-ps-dev">Medium</a></li>
   </ul>
 </footer>
-</div>
 <section id="dock" hidden data-l="player">
   <button id="pp" type="button"></button>
   <button id="next" type="button" data-l="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M5 5v14l10-7zM16 5h3v14h-3z"/></svg></button>
@@ -57,6 +59,9 @@
   <label class="sr" for="vol" data-t="volume">ความดัง</label><input id="vol" type="range" min="0" max="1" step=".01" value=".8">
   <i id="bar"></i>
 </section>
+<script defer src="cast.js"></script>
+<script defer src="rubber.js"></script>
+<script defer src="crew.js"></script>
 <script type="module" src="hub.js"></script>
 </body>
 </html>

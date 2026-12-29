@@ -4,12 +4,12 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt()};`
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('thira-hub-' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('thira-hub-' + k, JSON.stringify(v)); } catch {} } };
 
 const T = {
-  th: { front: 'หน้าแรก', play: 'เกม', use: 'เครื่องมือ', listen: 'เพลง', look: 'ภาพ', read: 'บทความ', dev: 'สำหรับนักพัฒนา', skip: 'ข้ามไปเนื้อหา', search: 'ค้นหา', clear: 'ล้างคำค้น', kinds: 'หมวด', today: 'หยิบมาให้วันนี้',
+  th: { tag: 'เกม เพลง ภาพ และของใช้ทำเอง เลือกตัวที่ถูกใจแล้วกดเข้าไปได้เลย', front: 'หน้าแรก', play: 'เกม', use: 'เครื่องมือ', listen: 'เพลง', look: 'ภาพ', read: 'บทความ', dev: 'สำหรับนักพัฒนา', devs: 'นักพัฒนา', uses: 'ของใช้', skip: 'ข้ามไปเนื้อหา', search: 'ค้นหา', clear: 'ล้างคำค้น', kinds: 'หมวด', today: 'หยิบมาให้วันนี้',
     phs: 'ย่อรูป แข่งรถ เพลงฝนตก', recent: 'เปิดล่าสุด', fresh: 'มาใหม่',
     hplay: 'เล่นเกม', hlearn: 'เรียนรู้แบบสนุก', huse: 'เครื่องมือที่ใครก็ใช้ได้', hlisten: 'ฟังเพลง', hlook: 'ดูภาพ', hread: 'อ่านบทความ', hdev: 'สำหรับนักพัฒนา', all: n => `ดูทั้งหมด ${n}`, more: n => `ดูต่ออีก ${n}`,
     found: (n, q) => `เจอ ${n} อย่างสำหรับ “${q}”`, none: q => `ไม่เจออะไรที่ตรงกับ “${q}”`, hint: 'ลองคำสั้นลง หรือ', back: 'กลับหน้าแรก', swapped: q => `แป้นพิมพ์น่าจะสลับภาษาอยู่ เลยค้นหา “${q}” ให้`,
     foot: 'ทั้งหมดนี้ทำโดย Thiraphat กับ Claude เปิดใช้ฟรี ไม่มีโฆษณา', about: 'เกี่ยวกับ Thiraphat', player: 'ตัวเล่นเพลง', next: 'เพลงถัดไป', volume: 'ความดัง', filter: 'กรองรายการ', every: 'ทั้งหมด', luck: { play: 'สุ่มเกมให้หน่อย', listen: 'สุ่มเพลง', look: 'สุ่มภาพให้ดู', dev: 'สุ่มเครื่องมือ' }, start: t => 'เล่นเพลง ' + t, stop: 'หยุดเพลง', wait: 'กำลังโหลดเพลง', fail: 'โหลดเพลงไม่ได้ ลองกดอีกครั้ง', nodata: 'โหลดรายการไม่ได้ ลองรีเฟรชหน้านี้' },
-  en: { front: 'Home', play: 'Games', use: 'Tools', listen: 'Music', look: 'Pictures', read: 'Articles', dev: 'For developers', skip: 'Skip to content', search: 'Search', clear: 'Clear search', kinds: 'Sections', today: "Today's picks",
+  en: { tag: 'Homemade games, songs, pictures and handy things. Pick a letter you like and step in.', front: 'Home', play: 'Games', use: 'Tools', listen: 'Music', look: 'Pictures', read: 'Articles', dev: 'For developers', devs: 'Dev', uses: 'Tools', skip: 'Skip to content', search: 'Search', clear: 'Clear search', kinds: 'Sections', today: "Today's picks",
     phs: 'Try racing, PDF, rainy music', recent: 'Opened recently', fresh: 'New here',
     hplay: 'Games', hlearn: 'Learn something', huse: 'Tools anyone can use', hlisten: 'Music', hlook: 'Pictures', hread: 'Articles', hdev: 'For developers', all: n => `See all ${n}`, more: n => `Show ${n} more`,
     found: (n, q) => `${n} ${n === 1 ? 'match' : 'matches'} for “${q}”`, none: q => `Nothing matches “${q}”`, hint: 'Try a shorter word, or', back: 'go back to the start', swapped: q => `Your keyboard looked like it was in the other language, so this is a search for “${q}”`,
@@ -136,7 +136,7 @@ const swap = q => { const th = /[\u0e00-\u0e7f]/.test(q), [a, b] = th ? [TH, US]
 function results() {
   let list = lookup(st.q), note = '', shown = st.q;
   if (!list.length) { const s = swap(st.q), again = s.trim() ? lookup(s) : []; if (again.length) { list = again; shown = s; note = `<p class="hint">${esc(L.swapped(s))}</p>`; } }
-  if (!list.length) { $('status').textContent = L.none(st.q); return `<section><h2>${esc(L.none(st.q))}</h2><p class="none">${esc(L.hint)} <button type="button" id="back">${esc(L.back)}</button></p></section>`; }
+  if (!list.length) { $('status').textContent = L.none(st.q); return `<section class="nothing">${lostArt()}<h2>${esc(L.none(st.q))}</h2><p class="none">${esc(L.hint)} <button type="button" id="back">${esc(L.back)}</button></p></section>`; }
   $('status').textContent = L.found(list.length, shown);
   if (list.length <= 12 && !list.every(i => asRows(i.k))) return note + block('mix', list, L.found(list.length, shown));
   const groups = []; for (const i of list) { let g = groups.find(x => x.k === i.k); if (!g) groups.push(g = { k: i.k, l: [] }); g.l.push(i); }
@@ -152,22 +152,28 @@ function kindView(k) {
 }
 
 // ---------- draw ----------
+// the crew is drawn once per language, so typing in the search box does not restart anyone
+function crew() {
+  $('kinds').innerHTML = KINDS.map(k => `<a href="#${k}" data-k="${k}" class="stage" style="--d:.1;--p:.5">${crewArt(k)}<span class="cap"><b>${esc(L[k])}</b><b class="sh">${esc(k === 'dev' ? L.devs : k === 'use' ? L.uses : L[k])}</b> <small>${by[k].length}</small></span></a>`).join('');
+  wake($('kinds'));
+}
 function draw() {
   const front = !st.q && !st.k;
   $('today').hidden = !front; $('clear').hidden = !$('q').value;
-  $('kinds').innerHTML = `<a href="./" data-home${front ? ' aria-current="page"' : ''}>${glyph('front')}${esc(L.front)}</a>` + KINDS.map(k => `<a href="#${k}"${!st.q && st.k === k ? ' aria-current="page"' : ''}>${glyph(k)}${esc(L[k])} <small>${by[k].length}</small></a>`).join('');
+  document.body.classList.toggle('front', front); document.body.dataset.k = st.q ? '' : st.k;
+  for (const e of $('kinds').children) st.k === e.dataset.k && !st.q ? e.setAttribute('aria-current', 'page') : e.removeAttribute('aria-current');
   if (front) { today(); $('status').textContent = ''; }
   $('view').innerHTML = st.q ? results() : st.k ? kindView(st.k) : home();
   document.title = (st.q || (st.k && L['h' + st.k]) ? (st.q || L['h' + st.k]) + ' · ' : '') + 'Thira Hub';
   for (const e of [$('kinds').querySelector('[aria-current]'), $('view').querySelector('.facets [aria-pressed=true]')]) if (e) e.parentNode.scrollLeft = e.offsetLeft - e.parentNode.offsetLeft - (e.parentNode.clientWidth - e.offsetWidth) / 2;
-  mark();
+  wake($('view')); mark();
 }
 function words() {
   L = T[lang]; document.documentElement.lang = lang;
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = L[e.dataset.t];
   for (const e of document.querySelectorAll('[data-l]')) e.setAttribute('aria-label', L[e.dataset.l]);
   $('lang').textContent = lang === 'th' ? 'English' : 'ไทย'; $('lang').lang = lang === 'th' ? 'en' : 'th';
-  $('q').placeholder = innerWidth <= 820 ? L.phs : L.search;
+  $('q').placeholder = L.phs;
 }
 function fromUrl() { const [k, g] = location.hash.slice(1).split('/'); st = { k: KINDS.includes(k) ? k : '', g: GROUPS[k]?.some(x => x[0] === g) ? g : '', q: new URLSearchParams(location.search).get('q')?.trim() ?? '' }; $('q').value = st.q; limit = history.state?.limit ?? 60; draw(); }
 function setQuery(q) { st = { k: '', g: '', q: q.trim() }; history.replaceState(null, '', location.pathname + (st.q ? '?q=' + encodeURIComponent(st.q) : '')); draw(); }
@@ -235,12 +241,13 @@ document.addEventListener('click', e => {
   if (e.target.id === 'back') goHome();
   if (e.target.id === 'more') { const n = limit; limit += 60; history.replaceState({ limit }, ''); draw(); $('view').querySelectorAll('li>*')[n]?.focus({ preventScroll: true }); }
 });
-$('kinds').addEventListener('click', e => { if (e.target.closest('[data-home]')) { e.preventDefault(); return goHome(); } if (st.q && e.target.closest('a')) { e.preventDefault(); history.pushState(null, '', location.pathname + e.target.closest('a').hash); fromUrl(); } });
+for (const [ev, on] of [['pointerover', true], ['pointerout', false], ['focusin', true], ['focusout', false]]) $('kinds').addEventListener(ev, e => { const a = e.target.closest('a'); if (a && !(e.relatedTarget && a.contains(e.relatedTarget))) a.classList.toggle('cheer', on); });
+$('kinds').addEventListener('click', e => { if (st.q && e.target.closest('a')) { e.preventDefault(); history.pushState(null, '', location.pathname + e.target.closest('a').hash); fromUrl(); } });
 $('home').addEventListener('click', e => { e.preventDefault(); goHome(); });
 $('q').addEventListener('input', () => setQuery($('q').value));
 $('clear').addEventListener('click', () => { goHome(); $('q').focus(); });
 $('find').addEventListener('submit', e => { e.preventDefault(); $('view').querySelector('li>*')?.focus(); });
-$('lang').addEventListener('click', () => { lang = lang === 'th' ? 'en' : 'th'; store.set('lang', lang); words(); draw(); });
+$('lang').addEventListener('click', () => { lang = lang === 'th' ? 'en' : 'th'; store.set('lang', lang); words(); crew(); draw(); });
 $('pp').addEventListener('click', () => state === 'on' || state === 'wait' ? halt() : start(current.id));
 $('next').addEventListener('click', next);
 $('vol').addEventListener('input', e => { volume = +e.target.value; store.set('vol', volume); if (player?.playing) player.setVolume(volume); });
@@ -254,8 +261,10 @@ addEventListener('pageshow', e => { if (e.persisted && items.length && !st.q && 
 
 words();
 try {
-  items = await (await fetch('hub.json')).json();
+  // letters are traced from the font, so give it a moment to arrive
+  const font = Promise.race([document.fonts.load('700 100px Mitr', 'กdB').catch(() => {}), new Promise(r => setTimeout(r, 2500))]);
+  items = await (await fetch('hub.json')).json(); await font;
   for (const k of KINDS) by[k] = items.filter(i => i.k === k);
   by.listen.sort((a, b) => !!a.sec - !!b.sec || b.date.localeCompare(a.date)); // Lofi Room, then the newest songs
-  items.forEach(index); fromUrl();
+  items.forEach(index); crew(); fromUrl();
 } catch (e) { console.error(e); $('view').innerHTML = `<p class="none">${esc(L.nodata)}</p>`; }
